@@ -1,0 +1,28 @@
+server:
+  port: 8889
+
+spring:
+  application:
+    name: offre-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/offer_service?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: tNKf3wG17FLKycaSUKlXh5aVcM2gixwLTnMpwmyB2nA=
+  expiration: 86400
+
+gateway-service:
+  url: http://localhost:8080
+
+logging:
+  level:
+    org.springframework.jdbc: DEBUG
+    com.zaxxer.hikari: DEBUG

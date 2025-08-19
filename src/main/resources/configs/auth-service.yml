@@ -1,0 +1,27 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: auth-service
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+jwt:
+  secret: tNKf3wG17FLKycaSUKlXh5aVcM2gixwLTnMpwmyB2nA=
+  expiration: 86400
+
+administration:
+  url: http://localhost:8888
+
+logging:
+  level:
+    isi.java.authservice: DEBUG
+    org.springframework.security: DEBUG
